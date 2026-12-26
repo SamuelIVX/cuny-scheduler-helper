@@ -85,6 +85,17 @@
                 "npm"
             ],
             "separateMajorMinor": true
+        },
+        {
+            "matchManagers": [
+                "github-actions"
+            ],
+            "matchPackageNames": [
+                "SamuelIVX/workflows",
+                "SamuelIVX/workflows/**"
+            ],
+            "groupName": "shared-ci",
+            "automerge": false
         }
     ],
     "lockFileMaintenance": {
